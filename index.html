@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Loaading Screen</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background: linear-gradient(to left, #83b0ff, #5695ff);
+      }
+
+      .nama_author {
+        font-size: 1rem;
+        margin: 0.6rem 0 2rem 0;
+        display: block;
+      }
+
+      .loading {
+        max-width: 50%;
+        line-height: 1.3;
+        font-size: 1.2rem;
+        font-weight: bold;
+        text-align: center;
+        font-family: "poppins", sans-serif;
+        color: white;
+      }
+
+      .animasi_loading {
+        width: 50px;
+        height: 50px;
+        border: 5px solid;
+        border-radius: 50%;
+        border-left-color: #dadada;
+        border-top-color: #dadada;
+        filter: drop-shadow(0 0 8px rgb(255, 255, 255))
+          drop-shadow(0 0 2px #fff);
+        display: inline-block;
+        animation: putar 600ms infinite linear;
+      }
+      @keyframes putar {
+        to {
+          transform: rotate(1turn);
+        }
+      }
+    </style>
+  </head>
+  <section class="loading">
+    <h1>ini adalah loading screen yang terus berputar.</h1>
+    <span class="nama_author">SVT | 2026</span>
+    <span class="animasi_loading"></span>
+  </section>
+</html>
